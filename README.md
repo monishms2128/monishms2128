@@ -12,7 +12,7 @@
 
 <!-- TYPING HEADER -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Monish+%F0%9F%91%8B;CS+Engineering+Student+%7C+SCSVMV+University;EX+PALS+Student+Leader+%7C+IIT+Madras+Initiative;Fast+Learner+%7C+Team+Player+%7C+Problem+Solver" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Monish+%F0%9F%91%8B;CS+Engineering+Student+%7C+SCSVMV+University;PALS+Student+Leader+%7C+IIT+Madras+Initiative;Fast+Learner+%7C+Team+Player+%7C+Problem+Solver" alt="Typing SVG"/>
 </p>
 
 ---
