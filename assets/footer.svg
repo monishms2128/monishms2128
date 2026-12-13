@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-label="Consistency beats intensity — show up every day.">
+  <style>
+    text{font-family:Poppins,'Segoe UI',Helvetica,Arial,sans-serif;text-anchor:middle}
+    .w1{animation:sl 9s linear infinite}.w2{animation:sl 14s linear infinite reverse}
+    @keyframes sl{from{transform:translateX(0)}to{transform:translateX(-400px)}}
+    .q{opacity:0;animation:fi 1s .2s ease forwards}@keyframes fi{to{opacity:1}}
+  </style>
+  <defs><clipPath id="c"><rect width="1000" height="150" rx="26"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="1000" height="150" fill="#F7EEDF"/>
+    <path class="w2" d="M-400 112 q100 -22 200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 V150 H-400Z" fill="#F7DFE4"/>
+    <path class="w1" d="M-400 122 q100 -22 200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 V150 H-400Z" fill="#9C2C41" opacity=".9"/>
+  </g>
+  <rect x="0.75" y="0.75" width="998.5" height="148.5" rx="25.5" fill="none" stroke="#E8D9BF" stroke-width="1.5"/>
+  <text class="q" x="500" y="58" font-size="22" font-weight="600" fill="#1C130D">“Consistency beats intensity — show up every day.”</text>
+  <text class="q" x="500" y="86" font-size="14" font-weight="500" fill="#7A6C5A" letter-spacing="1">Monish S M · Portfolio '27</text>
+</svg>
