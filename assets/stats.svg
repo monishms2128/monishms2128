@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="130" viewBox="0 0 1000 130" role="img" aria-label="5 projects, 10 certificates, 6 achievements, CGPA 8.09">
+  <style>
+    text{font-family:Poppins,'Segoe UI',Helvetica,Arial,sans-serif;text-anchor:middle}
+    .c{opacity:0;animation:up .8s ease forwards}
+    .c2{animation-delay:.12s}.c3{animation-delay:.24s}.c4{animation-delay:.36s}
+    @keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+    .n{font-size:44px;font-weight:700;fill:#B3202A}
+    .l{font-size:13px;font-weight:600;letter-spacing:2px;fill:#656B78}
+  </style>
+  <g class="c"><rect x="2" y="6" width="232" height="118" rx="22" fill="#FFFFFF" stroke="#E3DDD6" stroke-width="1.5"/><text class="n" x="118" y="68">5</text><text class="l" x="118" y="98">PROJECTS</text></g>
+  <g class="c c2"><rect x="256" y="6" width="232" height="118" rx="22" fill="#FFFFFF" stroke="#E3DDD6" stroke-width="1.5"/><text class="n" x="372" y="68">10</text><text class="l" x="372" y="98">CERTIFICATES</text></g>
+  <g class="c c3"><rect x="510" y="6" width="232" height="118" rx="22" fill="#FFFFFF" stroke="#E3DDD6" stroke-width="1.5"/><text class="n" x="626" y="68">6</text><text class="l" x="626" y="98">ACHIEVEMENTS</text></g>
+  <g class="c c4"><rect x="764" y="6" width="232" height="118" rx="22" fill="#FFFFFF" stroke="#E3DDD6" stroke-width="1.5"/><text class="n" x="880" y="68">8.09</text><text class="l" x="880" y="98">CGPA</text></g>
+</svg>
